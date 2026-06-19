@@ -1,0 +1,5 @@
+if your file doesnt run on local host open a new terminal and try executing the code below....
+curl -X POST \
+-H "Content-Type: application/json" \
+-d '{"prompt":"Hello, how are you today?"}' \
+http://127.0.0.1:5000/chatbot  
